@@ -1,0 +1,1 @@
+{"name": "One Short", "short_name": "One Short", "start_url": "./", "display": "standalone", "orientation": "portrait", "background_color": "#1c1220", "theme_color": "#1c1220", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}
